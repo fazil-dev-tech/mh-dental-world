@@ -260,27 +260,29 @@
    GLASS CARDS
    ══════════════════════════════════════════════════════════════ */
 .glass-card {
-  background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
-  border: 1px solid var(--glass-border);
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.78) 0%, rgba(255, 245, 248, 0.58) 100%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.55);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.55);
+  border: 1px solid rgba(255, 255, 255, 0.72);
   border-radius: var(--radius-xl);
-  box-shadow: var(--shadow-glass);
+  box-shadow: var(--shadow-glass), inset 0 1.5px 0 rgba(255, 255, 255, 0.92);
   padding: var(--sp-8);
   transition: all var(--duration-normal) var(--ease-out);
 }
 
 .glass-card:hover {
   transform: translateY(-5px);
-  box-shadow: var(--shadow-xl), 0 15px 30px -10px rgba(220, 53, 88, 0.2);
+  box-shadow: var(--shadow-xl), 0 15px 30px -10px rgba(220, 53, 88, 0.2), inset 0 1.5px 0 rgba(255, 255, 255, 1);
   border-color: var(--clr-primary-200);
 }
 
 .card {
-  background: var(--clr-white);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 251, 252, 0.84) 100%);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
   border-radius: var(--radius-xl);
-  box-shadow: var(--shadow-sm);
-  border: 1px solid var(--clr-gray-100);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(255, 228, 234, 0.75);
   padding: var(--sp-8);
   transition: all var(--duration-normal) var(--ease-out);
 }
